@@ -1,0 +1,1 @@
+(()=>{"use strict";console.log("my burger"),console.log("burger"),console.log("slider","my slider")})();
