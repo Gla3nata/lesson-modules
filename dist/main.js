@@ -1,1 +1,1 @@
-(()=>{"use strict";console.log("my burger"),console.log("burger"),console.log("slider","my slider")})();
+(()=>{"use strict";console.log("Модуль one.js"),console.log("Модуль two.js")})();

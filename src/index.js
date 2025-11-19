@@ -1,5 +1,5 @@
-import burger from './modules/burger';
-import sliderModule from './modules/slider';
+import one from './modules/one.js';
+import two from './modules/two.js';
 
-burger();
-sliderModule();
+one();
+two();
